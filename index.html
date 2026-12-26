@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="theme-color" content="#103364">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="referrer" content="no-referrer">
+  <title>飞驰小队 · 晴湾岛</title>
+  <link rel="icon" href="flag.svg">
+  <link rel="apple-touch-icon" href="turbo-180.png">
+  <meta name="description" content="一台 iPad、两部手机，一起在晴湾岛开高铁、赛车、捡宝箱。三人同屏的 3D 浏览器小游戏。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app"></main>
+  <div id="toast" aria-live="polite"></div>
+  <div id="modal" hidden></div>
+  <section id="splash">
+    <strong class="brand"><span>飞驰<i>小队</i></span><small>晴 湾 岛</small></strong>
+    <div class="progress"><b></b></div>
+    <div class="loadingText">正在准备小车…</div>
+    <noscript>请在 Safari 或 Chrome 中启用 JavaScript 后打开。</noscript>
+  </section>
+  <script>if(location.pathname.endsWith('/join')||location.hash.startsWith('#TBH1.')||location.search.includes('pad=1'))document.body.classList.add('handheld')</script>
+  <script src="qr.js"></script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
